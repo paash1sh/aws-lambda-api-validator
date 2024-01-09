@@ -60,3 +60,4 @@ class TestLambdaFunction:
         env_vars = response.get("Environment", {}).get("Variables", {})
         assert "DB_HOST" in env_vars
         assert "DB_NAME" in env_vars
+# lambda tests
