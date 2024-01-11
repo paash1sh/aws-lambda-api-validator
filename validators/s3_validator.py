@@ -42,3 +42,4 @@ class TestS3Storage:
         response = s3_client.list_objects_v2(Bucket=S3_BUCKET, MaxKeys=10)
         assert response["ResponseMetadata"]["HTTPStatusCode"] == 200
         assert "Contents" in response or response["KeyCount"] == 0
+# s3 validator
