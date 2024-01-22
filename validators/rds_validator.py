@@ -72,3 +72,4 @@ class TestRDSInstance:
         invalid_count = cursor.fetchone()[0]
         assert invalid_count == 0, f"Found {invalid_count} transactions with invalid amounts"
         cursor.close()
+# rds validator
