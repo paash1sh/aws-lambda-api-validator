@@ -62,3 +62,4 @@ class TestLambdaFunction:
         assert "DB_NAME" in env_vars
 # lambda tests
 # error tests
+# env vars test
